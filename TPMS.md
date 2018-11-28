@@ -258,7 +258,7 @@ void Transmit_byte_1(byte data) {//处理发射数据的函数
 
 #### 目前只是对2FSK的胎压信号进行伪造并发射,并没有对2FSK进行解调解码的操作,后面有时间的话会对这一块进行升级吧,增加嗅探解码的功能.
 
-#### 然后在我们的HackCube 上已经封装好了这个伪造胎压传感器的功能,各位对这块感兴趣的小伙伴可以看下我们HackCube 有任何问题的欢迎在我们的[社区](radiohack.net)上交流
+#### 然后在我们的HackCube 上已经封装好了这个伪造胎压传感器的功能,各位对这块感兴趣的小伙伴可以看下我们HackCube 有任何问题的欢迎在我们的[社区](https://unicorn.360.com/hackcube/)上交流
 
 #### 我们的硬件产品预计会在12月份年底左右上线,[Github](https://github.com/UnicornTeam/HackCube-Special),在我们社区上提交质量不错的文章是有机会拿到第一时间产品的哟~
 
