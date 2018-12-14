@@ -35,5 +35,5 @@
 
 
 # 软件使用
-  * [web](web_info)
-  * [Serial](Serial)
+  * web
+  * Serial
