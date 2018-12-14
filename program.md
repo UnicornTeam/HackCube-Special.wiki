@@ -10,13 +10,13 @@
 
 ### `esp8266`烧写
 
-![1544512030525](/home/nu11/.config/Typora/typora-user-images/1544512030525.png)
+![](https://file-temp.oss-cn-beijing.aliyuncs.com/20181214173443.png)
 
 #### 文件->首选项->附加开发板管理器网址->添加地址-> `http://arduino.esp8266.com/stable/package_esp8266com_index.json` 建议在`网络`设置中添加代理比较快.
 
 #### 重启arduino ide
 
-![1544512279515](/home/nu11/.config/Typora/typora-user-images/1544512279515.png)
+![](https://file-temp.oss-cn-beijing.aliyuncs.com/20181214173501.png)
 
 #### 工具->开发板->开发板管理->搜索`esp8266`->点击安装
 
@@ -24,7 +24,7 @@
 
 #### 打开 `https://github.com/UnicornTeam/HackCube-Special/blob/master/Software/ESP8266/ESP8266.ino
 
-![1544512997886](/home/nu11/.config/Typora/typora-user-images/1544512997886.png)
+![](https://file-temp.oss-cn-beijing.aliyuncs.com/20181214173525.png)
 
 #### 工具->开发板->选择 `NodeMCU 1.0`
 
