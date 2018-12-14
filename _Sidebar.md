@@ -1,7 +1,7 @@
 # 快速开始
-  * [简介](Introduction)
-  * [硬件](hardware)
-
+  * [简介](https://github.com/UnicornTeam/HackCube-Special/wiki)
+  * 硬件
+  * [程序烧写](program)
 
 # 功能介绍
 **WIFI**
