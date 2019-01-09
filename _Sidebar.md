@@ -7,7 +7,8 @@
 **WIFI**
 
   * ~~deauther~~
-
+  * Probe Request
+  * Beacon
 
 **NFC**
   * 低频卡嗅探
