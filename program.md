@@ -1,10 +1,10 @@
 ### `ATmega32u4`烧写
 
-工具->开发板 `LilyPadArduino USB`
+工具->开发板 `Arduino/Genuino Micro`
 
-端口-> 插上USB Micro 设备管理器会识别出硬件,如果插上后没有发现设备请检查硬件,该接口不仅作为ATmega32u4程序也是Badusb工作端口,从后台写入的键值通过该端口传出 
+端口-> 插上USB Micro 设备管理器会识别出硬件,如果插上后没有发现设备请检查硬件,该接口不仅作为`ATmega32u4`程序也是BadUSB工作端口
 
-![](https://file-temp.oss-cn-beijing.aliyuncs.com/20181101120104.png)
+![](https://file-temp.oss-cn-beijing.aliyuncs.com/20190109143924.png)
 
 然后编译上传就可以
 
@@ -22,7 +22,7 @@
 
 #### 项目->加载库->管理库->搜索`FastLED`->安装
 
-#### 打开 `https://github.com/UnicornTeam/HackCube-Special/blob/master/Software/ESP8266/ESP8266.ino
+#### 打开 `https://github.com/UnicornTeam/HackCube-Special/blob/master/Software/ESP8266/ESP8266.ino`
 
 ![](https://file-temp.oss-cn-beijing.aliyuncs.com/20181214173525.png)
 
