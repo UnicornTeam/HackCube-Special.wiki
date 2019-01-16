@@ -19,7 +19,7 @@
   * [TPMS](TPMS)
   * nRF24l01
   * 玩具遥控器
-  * 射频干扰
+  * [射频干扰/频率检测](Jam&Detection)
   * ~~频谱仪~~
   * [固定码](FIXED)
   * [滚动码](rollcode)
